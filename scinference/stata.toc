@@ -2,4 +2,4 @@
 1
 2
 3
-p verswlr Perform versatile weighted log-rank test Use verswlr With STATA 19
+p scinference Conformal and t-test inference for synthetic-control designs Use scinference With STATA 19
