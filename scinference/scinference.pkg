@@ -1,4 +1,6 @@
-D 'verswlr': Perform versatile weighted log-rank test Use verswlr With STATA 19
+D 'scinference': Conformal and t-test inference for synthetic-control designs Use scinference With STATA 19
 D
-F verswlr.ado
-F verswlr.sthlp
+F scinference.ado
+F scinference.sthlp
+F scinference_estat.ado
+F scinference_predict.ado
