@@ -1,6 +1,8 @@
 # scinference
 Conformal and t-test inference for synthetic-control designs Use scinference With STATA 19
 
+https://www.youtube.com/watch?v=JES6ucByogU
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
